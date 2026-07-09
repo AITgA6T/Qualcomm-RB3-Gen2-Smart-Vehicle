@@ -12,6 +12,21 @@ can optimize the performance of trained neural networks
 
 3\. It supports Yocto, Ubuntu, Android, and Windows for AI development
 
+## Performance Metrics
+
+- **AI Model**: YOLOv5s
+
+## Hardware
+
+- **Platform**:  [Dragonwing RB3 Gen2](https://www.qualcomm.com/developer/hardware/rb3-gen-2-development-kit)
+
+## Software & Toolkit
+
+- **Qualcomm AI Runtime (QAIRT) SDK**：v2.14
+- **System:** Ubuntu
+
+## Background & Solution
+
 ### Motivation:
 
 - To solve the problems of low efficiency and high cost in traditional manual material handling
