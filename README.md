@@ -20,13 +20,13 @@ can optimize the performance of trained neural networks
 
 ## Hardware
 
-- **Platform**:  [Arduino UNO Q]([https://www.qualcomm.com/developer/hardware/rb3-gen-2-development-kit](https://www.arduino.cc/product-uno-q))
+- **Platform**:  [Dragonwing RB3 Gen2](https://www.qualcomm.com/developer/hardware/rb3-gen-2-development-kit)
   
 
 ## Software & Toolkit
 
-- **System:** Linux Debian
-  
+- **Qualcomm AI Runtime (QAIRT) SDK**：v2.14
+- **System:** Ubuntu 
 
 ## Background & Solution
 
