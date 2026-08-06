@@ -46,6 +46,13 @@ can optimize the performance of trained neural networks
 
 <img src="assets/media/image1.png" style="width:5.76806in;height:2.51458in" />
 
-### Demo:
+## Demo:
 
 <img src="assets/media/demo.gif" width="720" alt="RB3 Gen2 Smart Vehicle Demo" />
+
+## Contact
+If you require any further information, please feel free to contact:
+
+TW: qualcomm.tw@aitgroup.com.tw
+
+CN: qualcomm.cn@aitgroup.com.tw
